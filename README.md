@@ -1,3 +1,10 @@
+<div></div>
+
+<div align="center">
+  
+  ![bleh](https://pixelsafari.neocities.org/dividers/line/barbedthorns.png)
+
+
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=His+name+is+Mr.+Midnight+!" alt="Typing SVG" /></a>
 </a>
@@ -57,9 +64,11 @@ ${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the 
 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
 
-![bleh](https://file.garden/ap-GrVKGYjQSf0RV/%3C3)
+<p align="center">
+  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/fiann.JPG" width="20%"
 
-${\textsf{\color{#ffcf69} < parentss:}}$ [metalz](https://github.com/EquivocalSys) [starazzi](https://github.com/CosmeticStar) ${\textsf{\color{#ffcf69} sibs:}}$[bella](https://github.com/Lampertty) [gabs](https://github.com/corner-dweller) ${\textsf{\color{#ffcf69} hellspawns:}}$ [skylar](https://github.com/Velvetviel) [skidz](https://github.com/SKIDSpooKz) [mira #1](https://github.com/Velvetvow) [miko](https://github.com/kimsqo) [avery](https://github.com/subspace-kisser) [kuro](https://github.com/KuroBroflovski) [solan](https://github.com/solanmarsh)${\textsf{\color{#ffcf69} 3}}$
+</a>
 
-${\textsf{\color{#f9f680} < rascals }}$ [suki](https://github.com/SukiiChu) [andy](https://github.com/FinnFxnn) [salem](https://github.com/salemsweetness) [majin](https://github.com/HEDGYMAJIN) [metal](https://github.com/Terrificorice) [sonkers](https://github.com/windlesstorm) [moxxo](https://github.com/Moiemon) [mira #2](https://github.com/lilkittn) [relic](https://github.com/jadeharleypaw) [john](https://github.com/Johnlock4ev)
-[chompersaur](https://github.com/chomperoni) [yatta](https://github.com/ilyYatta) [limneezy](https://github.com/Sour-Lim) [doranchito](https://github.com/DoritoBagzz) [baekho](https://github.com/MechanicalBurn) [mookie](https://github.com/M1XOSiY) [draco](https://github.com/Draco-Marco) [louie](https://github.com/DesolateMeadow) [rokia](https://github.com/rrokia13) [emma](https://github.com/wimsicxl) [jewel](https://github.com/fluffybunipawzz)${\textsf{\color{#f9f680} + all of my oomfs in my follows! 3 }}$
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=As+dark+as+the+deepest+night+!" alt="Typing SVG" /></a>
+</a>
