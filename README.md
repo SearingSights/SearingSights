@@ -1,7 +1,7 @@
 BIIGIG FATTT WIPPPP
 
 <p align="center">
-  <a href="(https://finnfxnn.straw.page/)">
+  <a href="https://finnfxnn.straw.page/">
     <img src="https://file.garden/ap-GrVKGYjQSf0RV/strwpage" width="20%" alt="second" />
   </a>
   <a href="https://lazikoolaid.atabook.org">
