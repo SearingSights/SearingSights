@@ -1,10 +1,19 @@
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=His+name+is+Mr.+Midnight+!" alt="Typing SVG" /></a>
+</a>
 
 <p align="center">
-  <a href="https://finnfxnn.straw.page/">
+  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/fwan.JPG" width="20%"
+
+</a>
+
+<p align="center">
+ <a href="https://finnfxnn.straw.page/">
     <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(9).png" width="30%" alt="second" />
   </a>
   <a href="https://finnfxnn.atabook.org/">
     <img src="https://file.garden/axr5KT4dtjBteej2/brah.png" width="30%" alt="third" />
+   
   </a>
 </p>
 
@@ -14,10 +23,22 @@
 <div></div>
 
 <div align="center">
+  
+![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)
+
+<div></div>
+
+<div align="center">
 
 ![Profile views](https://komarev.com/ghpvc/?username=lazikoly&color=2C247F&style=flat&label=silly+goobers&abbreviated=true)
 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/shads)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/TIKTLALL)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/superstartails)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/awhchudlilsonic)
+
+<div></div>
+
+<div align="center">
+  
+![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)
 
   ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/DAWG)${\textsf{\color{#2c247f}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/ap-GrVKGYjQSf0RV/WOAUH)
   ${\textsf{\color{#6d2584} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! tails is my comf character ever <3 ,, ₊⊹}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Chaoo)
