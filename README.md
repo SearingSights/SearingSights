@@ -1,15 +1,16 @@
-BIIGIG FATTT WIPPPP
 
 <p align="center">
   <a href="https://finnfxnn.straw.page/">
-    <img src="https://file.garden/ap-GrVKGYjQSf0RV/strwpage" width="20%" alt="second" />
+    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(9).png" width="30%" alt="second" />
   </a>
-  <a href="https://lazikoolaid.atabook.org">
-    <img src="https://file.garden/ap-GrVKGYjQSf0RV/atabook" width="20%" alt="third" />
+  <a href="https://finnfxnn.atabook.org/">
+    <img src="https://file.garden/axr5KT4dtjBteej2/brah.png" width="30%" alt="third" />
   </a>
 </p>
 
-![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Untitled791_20260908010026.png)
+<p align="center">
+<a style="text-align: center;"><img src="https://64.media.tumblr.com/9b4922cbb3847201b0ced9b3dd2ec582/36a65c59215af946-27/s400x600/d25c67e700d23bd9c86746d96245e6d4df956c7b.gifv" class="fr-fic fr-dii" width="165" height="49.5"><img src="https://64.media.tumblr.com/ae428b9b250b512618011a4c4e6f5176/36a65c59215af946-b7/s400x600/b4ffeffac6da3382fc4d141c1c6b841468473318.gifv" class="fr-fic fr-dii" width="169" height="50.6953"></p>
+
 <div></div>
 
 <div align="center">
