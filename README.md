@@ -1,8 +1,5 @@
-<div></div>
-
-<div align="center">
-  
-  ![bleh](https://pixelsafari.neocities.org/dividers/line/barbedthorns.png)
+<p align="center">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/bluefairy"><img src="https://file.garden/axr5KT4dtjBteej2/moonhanging" width="55%"><img src="https://file.garden/axr5KT4dtjBteej2/star." width="12%">
 
 
 <p align="center">
@@ -31,7 +28,7 @@
 
 <div align="center">
   
-![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)
+![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
 
 <div></div>
 
@@ -45,7 +42,7 @@
 
 <div align="center">
   
-![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)![bleh](https://pixelsafari.neocities.org/dividers/star/multi/pixel.png)
+![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
 
   ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/DAWG)${\textsf{\color{#2c247f}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/ap-GrVKGYjQSf0RV/WOAUH)
   ${\textsf{\color{#6d2584} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! tails is my comf character ever <3 ,, ₊⊹}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Chaoo)
@@ -72,3 +69,6 @@ ${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=As+dark+as+the+deepest+night+!" alt="Typing SVG" /></a>
 </a>
+
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png"><img src="https://file.garden/axr5KT4dtjBteej2/bluerose"><img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png">
