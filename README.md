@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://64.media.tumblr.com/9b4922cbb3847201b0ced9b3dd2ec582/36a65c59215af946-27/s400x600/d25c67e700d23bd9c86746d96245e6d4df956c7b.gifv" class="fr-fic fr-dii" width="165" height="49.5"><img src="https://64.media.tumblr.com/ae428b9b250b512618011a4c4e6f5176/36a65c59215af946-b7/s400x600/b4ffeffac6da3382fc4d141c1c6b841468473318.gifv" class="fr-fic fr-dii" width="169" height="50.6953"></p>
+<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1328524599612407859/1583062318395424918/Untitled79_20261216211110.png?ex=6b25052c&is=6b23b3ac&hm=31d74c014689c14bfb2d74218303cbe21f16b04f8152e7f7080de6298540fd6a&format=webp&quality=lossless&width=640&height=113" class="fr-fic fr-dii" width="60%"></p>
 
 <div></div>
 
