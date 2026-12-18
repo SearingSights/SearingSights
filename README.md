@@ -21,8 +21,8 @@
   </a>
 </p>
 
-<p align="right">
-<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583303206119800863/New_board_9.png?ex=6b25e584&is=6b249404&hm=805de9551062bbb3bf3f0aa2c3afad00ffb37d9b6c7bfa1d94a017712e6a9323&format=webp&quality=lossless&width=1536&height=864" width="90%"/p>
+<p align="center">
+<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="75%"/p>
 
 <div></div>
 
