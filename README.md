@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335921713252/New_board_13.png?ex=6b25f578&is=6b24a3f8&hm=dd334d3eec870af3487d4a32c4a01761e7a1975e028879982930e2c816dd5546&format=webp&quality=lossless&width=1024&height=922" width="35%"
+  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335921713252/New_board_13.png?ex=6b25f578&is=6b24a3f8&hm=dd334d3eec870af3487d4a32c4a01761e7a1975e028879982930e2c816dd5546&format=webp&quality=lossless&width=1024&height=922" width="28%"
 
 </a>
 
@@ -73,7 +73,7 @@ ${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
 
 <p align="center">
-  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335430713374/New_board_16.png?ex=6b25f578&is=6b24a3f8&hm=a9d00e210db667e88123a30be57800c9ab8b850e6128304e5a1b6b4b9308f41c&format=webp&quality=lossless&width=1024&height=922" width="35%"
+  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335430713374/New_board_16.png?ex=6b25f578&is=6b24a3f8&hm=a9d00e210db667e88123a30be57800c9ab8b850e6128304e5a1b6b4b9308f41c&format=webp&quality=lossless&width=1024&height=922" width="28%"
 
 </a>
 
