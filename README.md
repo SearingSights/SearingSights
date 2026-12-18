@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1328524599612407859/1583062318395424918/Untitled79_20261216211110.png?ex=6b25052c&is=6b23b3ac&hm=31d74c014689c14bfb2d74218303cbe21f16b04f8152e7f7080de6298540fd6a&format=webp&quality=lossless&width=640&height=113" class="fr-fic fr-dii" width="60%"></p>
+<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583303206119800863/New_board_9.png?ex=6b25e584&is=6b249404&hm=805de9551062bbb3bf3f0aa2c3afad00ffb37d9b6c7bfa1d94a017712e6a9323&format=webp&quality=lossless&width=1536&height=864" width="90%"/p>
 
 <div></div>
 
