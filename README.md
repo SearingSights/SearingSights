@@ -31,7 +31,7 @@
 </a>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
 
 </a>
 
@@ -40,26 +40,26 @@
 <div align="center">
   
 
-  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)${\textsf{\color{#FFADAD}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)
+  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)${\textsf{\color{#FFADAD} Hiya !! I'm Andy , Finny , or Silver !! ₍ᐢ..ᐢ₎♡ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)
   
-  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)${\textsf{\color{#FFD6A5} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! ,, ₊⊹}}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)
+  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)${\textsf{\color{#FFD6A5} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! ⚞^. .^⚟ }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} Though you can find me near Bakery on Safe Server #2 Or the Homestuck Area at the 18+ Server !! ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧ }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)${\textsf{\color{#CAFFBF} almost always at the bottom of sonic area!!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)${\textsf{\color{#CAFFBF} If I'm anywhere else on the map , I'm either with friends or isolating to focus on stuff !! ₍^. .^₎Ⳋ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#9BF6FF} dni lists r stupid,, i block freely !!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#9BF6FF} I check my tab often , but I'm not very aware , please whisper me if you wanna interact !! (,,>﹏<,,) }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)${\textsf{\color{#BDB2FF} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)${\textsf{\color{#BDB2FF} c+h is always good , I dont mind being copied / inspo'd ( as long as you dont impersonate me !! ) (˶ˆᗜˆ˵) }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.) ${\textsf{\color{#FFC6FF} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.) ${\textsf{\color{#FFC6FF} Lastly , I block freely !! ( especially in large crowds , it's nothing personal I just like space (..◜ᴗ◝..) ) }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.)
 
 
 <div></div>
 
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
 
 </a>
 
