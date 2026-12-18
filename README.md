@@ -28,7 +28,7 @@
 </a>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/pink349." width="98%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/pink349." width="88%">
 
 
 <p align="center">
