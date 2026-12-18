@@ -28,6 +28,13 @@
 <p align="center">
 <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="60%"/p>
 
+</a>
+
+<p align="center">
+  <img src="https://file.garden/axr5KT4dtjBteej2/sparkles" /p>
+
+</a>
+
 <div></div>
 
 <div align="center">
@@ -44,13 +51,9 @@
 
 ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#9BF6FF} dni lists r stupid,, i block freely !!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)${\textsf{\color{#A0C4FF} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)${\textsf{\color{#BDB2FF} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)
 
-${\textsf{\color{#BDB2FF}cuddle/hide/whisper/cover/boop/kiss freelys!! i LOAVVFF cuddlin in silence!!}}$
-
-${\textsf{\color{#FFC6FF}i'd prefer you int w/ me first, im anxious to make the first move to any1, especially in the sonic area,, :broken_heart:}}$
-
-![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.) ${\textsf{\color{#FFC6FF} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.)
 
 
 <div></div>
