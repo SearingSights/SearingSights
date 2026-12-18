@@ -31,7 +31,7 @@
 </a>
 
 <p align="center">
-  <img src="https://file.garden/axr5KT4dtjBteej2/sparkles" /p>
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
 
 </a>
 
@@ -39,7 +39,6 @@
 
 <div align="center">
   
-![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
 
   ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)${\textsf{\color{#FFADAD}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly36.)
   
@@ -58,10 +57,11 @@
 
 <div></div>
 
-<div align="center">
-  
-![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
 
+<p align="center">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/sparkles3"><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
+
+</a>
 
 
 <p align="center">
