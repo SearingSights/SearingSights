@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/fwan.JPG" width="20%"
+  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335921713252/New_board_13.png?ex=6b25f578&is=6b24a3f8&hm=dd334d3eec870af3487d4a32c4a01761e7a1975e028879982930e2c816dd5546&format=webp&quality=lossless&width=1024&height=922" width="35%"
 
 </a>
 
@@ -22,7 +22,11 @@
 </p>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="75%"/p>
+ <a href="https://pronouns.cc/@FinnyFxnny">
+    <img src="https://media.discordapp.net/attachments/1328524599612407859/1583309769614168186/New_board_11.png?ex=6b25eba1&is=6b249a21&hm=49e4fea1d6f14b5a10980804a4f73b32c7a9330784ed0273489acfe23d1dba46&format=webp&quality=lossless" width="45%" alt="fourth" />
+
+<p align="center">
+<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="60%"/p>
 
 <div></div>
 
@@ -34,7 +38,14 @@
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=lazikoly&color=2C247F&style=flat&label=silly+goobers&abbreviated=true)
+![bleh](https://file.garden/ap-GrVKGYjQSf0RV/shads)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/TIKTLALL)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/superstartails)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/awhchudlilsonic)
+
+<p align="center">
+<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1328524599612407859/1583314393775743037/New_board_12.png?ex=6b25eff0&is=6b249e70&hm=235009768d5c7a2c95d9617f8f391a620f4c1e6cd330fbd3986f7a61cbb67e25&format=webp&quality=lossless&width=1024&height=921" width="50%"
+
+<div></div>
+
+<div align="center">
 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/shads)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/TIKTLALL)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/superstartails)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/awhchudlilsonic)
 
@@ -62,7 +73,7 @@ ${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
 
 <p align="center">
-  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/fiann.JPG" width="20%"
+  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335430713374/New_board_16.png?ex=6b25f578&is=6b24a3f8&hm=a9d00e210db667e88123a30be57800c9ab8b850e6128304e5a1b6b4b9308f41c&format=webp&quality=lossless&width=1024&height=922" width="35%"
 
 </a>
 
