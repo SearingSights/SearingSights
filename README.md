@@ -34,6 +34,31 @@
   
 ![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
 
+  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#2c247f}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
+  
+  ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)${\textsf{\color{#6d2584} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! ,, ₊⊹}}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
+
+![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
+
+${\textsf{\color{#9f2c81} almost always at the bottom of sonic area!!}}$
+
+${\textsf{\color{#c63f78} dni lists r stupid,, i block freely !!}}$
+
+${\textsf{\color{#e45c6e} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$
+
+${\textsf{\color{#f78065}cuddle/hide/whisper/cover/boop/kiss freelys!! i LOAVVFF cuddlin in silence!!}}$
+
+${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the first move to any1, especially in the sonic area,, :broken_heart:}}$
+
+![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
+
+
+<div></div>
+
+<div align="center">
+  
+![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
+
 <div></div>
 
 <div align="center">
@@ -49,28 +74,12 @@
 
 ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/shads)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/TIKTLALL)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/superstartails)![bleh](https://file.garden/ap-GrVKGYjQSf0RV/awhchudlilsonic)
 
-<div></div>
 
-<div align="center">
+<p align="center">
+  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/cat6." width="65%"><img src="https://file.garden/axr5KT4dtjBteej2/cat55." width="5%">
+
+  </a>
   
-![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)![bleh](https://file.garden/axr5KT4dtjBteej2/sparkles3)
-
-  ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/DAWG)${\textsf{\color{#2c247f}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/ap-GrVKGYjQSf0RV/WOAUH)
-  ${\textsf{\color{#6d2584} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! tails is my comf character ever <3 ,, ₊⊹}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Chaoo)
-
-![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
-
-${\textsf{\color{#9f2c81} almost always at the bottom of sonic area!!}}$
-
-${\textsf{\color{#c63f78} dni lists r stupid,, i block freely !!}}$
-
-${\textsf{\color{#e45c6e} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$
-
-${\textsf{\color{#f78065}cuddle/hide/whisper/cover/boop/kiss freelys!! i LOAVVFF cuddlin in silence!!}}$
-
-${\textsf{\color{#ffa761}i'd prefer you int w/ me first, im anxious to make the first move to any1, especially in the sonic area,, :broken_heart:}}$
-
-![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#F9F680} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
 
 <p align="center">
   <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335430713374/New_board_16.png?ex=6b25f578&is=6b24a3f8&hm=a9d00e210db667e88123a30be57800c9ab8b850e6128304e5a1b6b4b9308f41c&format=webp&quality=lossless&width=1024&height=922" width="28%"
