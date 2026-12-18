@@ -13,10 +13,10 @@
 
 <p align="center">
  <a href="https://finnfxnn.straw.page/">
-    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(9).png" width="30%" alt="second" />
+    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(9).png" width="45%" alt="second" />
   </a>
   <a href="https://finnfxnn.atabook.org/">
-    <img src="https://file.garden/axr5KT4dtjBteej2/brah.png" width="30%" alt="third" />
+    <img src="https://file.garden/axr5KT4dtjBteej2/brah.png" width="45%" alt="third" />
    
   </a>
 </p>
