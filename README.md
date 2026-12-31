@@ -34,15 +34,15 @@
   
   ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)${\textsf{\color{#f6e8c8} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! .⋆❀° }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#b94e32} Though you can find me near the Bakery on Safe Server 2 !! Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#87712f} Though you can find me near the Bakery on Safe Server 2 !! Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
 
 ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)${\textsf{\color{#f6e8c8} If I'm anywhere else on the map , I'm either with friends or isolating to focus on stuff !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#b94e32} I check my tab often , but I'm not very aware , please whisper me if you wanna interact !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)${\textsf{\color{#87712f} I check my tab often , but I'm not very aware , please whisper me if you wanna interact !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly29)
 
 ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)${\textsf{\color{#f6e8c8} c+h is always good , I dont mind being copied / inspo'd ( as long as you dont impersonate me !! ) .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly25.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.) ${\textsf{\color{#b94e32} Lastly , I block freely !! ( especially in large crowds , it's nothing personal I just like empty space ) .⋆❀° }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.) ${\textsf{\color{#87712f} Lastly , I block freely !! ( especially in large crowds , it's nothing personal I just like empty space ) .⋆❀° }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly27.)
 
 
 <div></div>
