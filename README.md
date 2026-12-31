@@ -30,7 +30,7 @@
 <div align="center">
   
 
-  ![bleh](https://file.garden/axr5KT4dtjBteej2/mono42)${\textsf{\color{#87712f} Hiya !! I'm Andy , Prezz , or Silver !! ₍ᐢ..ᐢ₎♡ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/mono42)
+  ![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)${\textsf{\color{#87712f} Hiya !! I'm Andy , Prezz , or Silver !! ₍ᐢ..ᐢ₎♡ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)
   
   ![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)${\textsf{\color{#f6e8c8} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! ☕︎ ↟↟ }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)
 
