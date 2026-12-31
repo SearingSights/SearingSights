@@ -30,7 +30,7 @@
 </details>
  <div align="center">
 <details>
-<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/c7d6758f94310025ff4c50bca7094082/143f9844278da428-0d/s75x75_c1/cb07e7b6208785505e12b84e253bdf357a0f7dfd.webp" width="20" alt="icon" />&nbsp;&nbsp;$\color{#db0035}{\textsf{(𝐑𝐄𝐀𝐃) 𝐃𝐎 𝐍𝐎𝐓 𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓!!}}$</summary><br>
+<summary>$\color{#db0035}$  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/c7d6758f94310025ff4c50bca7094082/143f9844278da428-0d/s75x75_c1/cb07e7b6208785505e12b84e253bdf357a0f7dfd.webp" width="20" alt="icon" />&nbsp;&nbsp;(𝐑𝐄𝐀𝐃) 𝐃𝐎 𝐍𝐎𝐓 𝐈𝐍𝐓𝐄𝐑𝐀𝐂𝐓!!</summary><br>
 ${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
  ${\textsf{\color{#f5bebe} Ever since I was a kid, I did NOT like Christmas at all,}}$
   ${\textsf{\color{#f5bebe} I could tolerate it,but I just }}$
