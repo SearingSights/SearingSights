@@ -4,18 +4,18 @@
 
 
 <p align="center">
- <a href="https://finnfxnn.straw.page/">
-    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(9).png" width="45%" alt="second" />
+ <a href="https://cxmpcxmpbell.straw.page/">
+    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(5).png" width="45%">
   </a>
-  <a href="https://finnfxnn.atabook.org/">
-    <img src="https://file.garden/axr5KT4dtjBteej2/brah.png" width="45%" alt="third" />
+  <a href="https://lakelilac.atabook.org/">
+    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(6).png" width="35%">
    
   </a>
 </p>
 
 <p align="center">
- <a href="https://pronouns.cc/@FinnyFxnny">
-    <img src="https://file.garden/axr5KT4dtjBteej2/New_board_11.webp" width="45%" />
+ <a href="https://pronouns.cc/@CxmpCxmpbell">
+    <img src="https://file.garden/axr5KT4dtjBteej2/New%20board%20(7).png" width="40%">
 
 </a>
 
