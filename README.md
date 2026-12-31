@@ -19,17 +19,9 @@
 
 </a>
 
+
 <p align="center">
 <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/tumblr_49577f6cf573845fec93e71b0f112530_8d68995c_640.png" width="90%">
-
-
-<p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/salem.webp" width="60%"/p>
-
-</a>
-
-<p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
 
 </a>
 
@@ -57,7 +49,7 @@
 
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/blue200." width="5%"><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/nyan."><img src="https://file.garden/axr5KT4dtjBteej2/blue201." width="5%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/tumblr_49577f6cf573845fec93e71b0f112530_8d68995c_640.png" width="90%">
 
 </a>
 
@@ -88,17 +80,9 @@
 
   
 
-<p align="center">
-  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335430713374/New_board_16.png?ex=6b25f578&is=6b24a3f8&hm=a9d00e210db667e88123a30be57800c9ab8b850e6128304e5a1b6b4b9308f41c&format=webp&quality=lossless&width=1024&height=922" width="28%"
-
 </a>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=As+dark+as+the+deepest+night+!" alt="Typing SVG" width="70%"/>
-
-</a>
-
-<p align="center">
-  <img src="https://file.garden/axr5KT4dtjBteej2/tumblr_24b31da920856d5f6b5fae228eaad881_347b4dce_640.png" width="75%">
+  <img src="https://file.garden/axr5KT4dtjBteej2/guhp.png" width="90%">
 
   </a>
