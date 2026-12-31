@@ -48,10 +48,10 @@ ${\textsf{\color{#f6e8c8} I'm Andy , Prezz , or Silver !! ₍ᐢ..ᐢ₎♡ }}$<
  <div align="center">
 <details>
 <summary>$\color{#f6e8c8}{\textsf{Where you can find me !!}}$&nbsp;&nbsp; <img src="https://file.garden/axr5KT4dtjBteej2/bro137.webp" width="20" alt="icon" />&nbsp;&nbsp;</summary><br>
-${\textsf{\color{#87712f} You can find me in various places around the map across the servers ☕︎ ↟↟ }}$<br>
+${\textsf{\color{#87712f} You can find me in various places around the map and across the servers ☕︎ ↟↟ }}$<br>
  ${\textsf{\color{#87712f} Safe Server 1 : Spawn , STH Area , or Marketplace ☕︎ ↟↟ }}$<br>
-  ${\textsf{\color{#87712f} Safe Server 2 : Near Bakery , Campsite , Docks ☕︎ ↟↟ }}$<br>
-  ${\textsf{\color{#87712f} 18+ : Homestuck Area , near Bakery , Docks ☕︎ ↟↟ }}$<br>
+  ${\textsf{\color{#87712f} Safe Server 2 : Near Bakery , Campsite , or Docks ☕︎ ↟↟ }}$<br>
+  ${\textsf{\color{#87712f} 18+ : Homestuck Area , near Bakery , or Docks ☕︎ ↟↟ }}$<br>
    ${\textsf{\color{#87712f} If I'm anywhere else , I'm either with friends or going solo ☕︎ ↟↟ }}$<br>
    ${\textsf{\color{#87712f} I sometimes isolate to focus on important tasks as I'm easily distracted ☕︎ ↟↟}}$<br>
   
@@ -66,12 +66,12 @@ ${\textsf{\color{#87712f} You can find me in various places around the map acros
  <div align="center">
 <details>
 <summary>$\color{#87712f}{\textsf{Good things to know !!}}$&nbsp;&nbsp; <img src="https://file.garden/axr5KT4dtjBteej2/bro302" width="20" alt="icon" />&nbsp;&nbsp;</summary><br>
-${\textsf{\color{#f6e8c8} I'm usually on often , but I'm mostly offtab , whispering me is the way to get my attention ☕︎ ↟↟ }}$<br>
- ${\textsf{\color{#f6e8c8} C+h is always on , even if I have DNI on , I just don't want to be spoken to , but cuds are okay ☕︎ ↟↟ }}$<br>
+${\textsf{\color{#f6e8c8} I'm online often , but I'm almost always offtab , whispering me is the quickest way to get my attention ☕︎ ↟↟ }}$<br>
+ ${\textsf{\color{#f6e8c8} C+h is always on , even if my name has DNI , I just don't want to be spoken to , but cuds are okay ☕︎ ↟↟ }}$<br>
   ${\textsf{\color{#f6e8c8} You can take all the inspiration you want off my ponies , no questions asked ☕︎ ↟↟ }}$<br>
-  ${\textsf{\color{#f6e8c8} You can even copy them right down to each pixel if you please , no complaints here ☕︎ ↟↟ }}$<br>
+  ${\textsf{\color{#f6e8c8} You can even copy them entirely if you please , no crazy complaints here ☕︎ ↟↟ }}$<br>
    ${\textsf{\color{#f6e8c8} Though I do ask that you refrain from impersonating me if you choose to copy ☕︎ ↟↟ }}$<br>
-   ${\textsf{\color{#f6e8c8} I block freely , heavily if I'm in a large crowd , it's nothing personal , I just prefer empty spaces ☕︎ ↟↟}}$<br>
+   ${\textsf{\color{#f6e8c8} I block freely , especially if I'm in a large crowd , it's nothing personal , I just prefer empty spaces ☕︎ ↟↟}}$<br>
   
   
 </details>
