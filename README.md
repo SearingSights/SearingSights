@@ -20,7 +20,7 @@
 </a>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/tumblr_49577f6cf573845fec93e71b0f112530_8d68995c_640.png" width="75%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/tumblr_49577f6cf573845fec93e71b0f112530_8d68995c_640.png" width="90%">
 
 
 <p align="center">
