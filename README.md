@@ -1,15 +1,7 @@
 <p align="center">
-  <img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png"><img src="https://file.garden/axr5KT4dtjBteej2/bluerose"><img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png">
-
-
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=His+name+is+Mr.+Midnight+!" alt="Typing SVG" width="70%"/></a>
+  <img src="https://file.garden/axr5KT4dtjBteej2/bro17.png">
 </a>
 
-<p align="center">
-  <a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583320335921713252/New_board_13.png?ex=6b25f578&is=6b24a3f8&hm=dd334d3eec870af3487d4a32c4a01761e7a1975e028879982930e2c816dd5546&format=webp&quality=lossless&width=1024&height=922" width="28%"
-
-</a>
 
 <p align="center">
  <a href="https://finnfxnn.straw.page/">
@@ -28,7 +20,7 @@
 </a>
 
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/pink349." width="88%">
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/tumblr_49577f6cf573845fec93e71b0f112530_8d68995c_640.png" width="75%">
 
 
 <p align="center">
@@ -102,8 +94,11 @@
 </a>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=As+dark+as+the+deepest+night+!" alt="Typing SVG" width="70%"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&color=FFFFFF&center=true&width=435&lines=As+dark+as+the+deepest+night+!" alt="Typing SVG" width="70%"/>
+
 </a>
 
 <p align="center">
-  <img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png"><img src="https://file.garden/axr5KT4dtjBteej2/bluerose"><img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png">
+  <img src="https://file.garden/axr5KT4dtjBteej2/tumblr_24b31da920856d5f6b5fae228eaad881_347b4dce_640.png" width="75%">
+
+  </a>
