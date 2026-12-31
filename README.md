@@ -1,5 +1,5 @@
 <p align="center">
-<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/bluefairy"><img src="https://file.garden/axr5KT4dtjBteej2/moonhanging" width="55%"><img src="https://file.garden/axr5KT4dtjBteej2/star." width="12%">
+  <img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png"><img src="https://file.garden/axr5KT4dtjBteej2/bluerose"><img src="https://pixelsafari.neocities.org/stamps/more/unicorn.png">
 
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 <p align="center">
  <a href="https://pronouns.cc/@FinnyFxnny">
-    <img src="https://media.discordapp.net/attachments/1328524599612407859/1583309769614168186/New_board_11.png?ex=6b25eba1&is=6b249a21&hm=49e4fea1d6f14b5a10980804a4f73b32c7a9330784ed0273489acfe23d1dba46&format=webp&quality=lossless" width="45%" alt="fourth" />
+    <img src="https://file.garden/axr5KT4dtjBteej2/New_board_11.webp" width="45%" />
 
 </a>
 
@@ -32,7 +32,7 @@
 
 
 <p align="center">
-<a style="text-align: center;"><img src="https://media.discordapp.net/attachments/1148828759496065064/1583306685005693028/New_board_10.png?ex=6b25e8c2&is=6b249742&hm=17573da55af0a8811ff5ae1a91950d5cdc76d7d6c60437b88b7680cf671b2061&format=webp&quality=lossless&width=1536&height=887" width="60%"/p>
+<a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/salem.webp" width="60%"/p>
 
 </a>
 
@@ -50,7 +50,7 @@
   
   ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)${\textsf{\color{#FFD6A5} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! .⋆❀° }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly37.)
 
-![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} Though you can find me near Bakery on Safe Server 2 Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
+![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31) ${\textsf{\color{#FDFFB6} Though you can find me near the Bakery on Safe Server 2 !! Or the Homestuck Area at the 18+ Server !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly31)
 
 ![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)${\textsf{\color{#CAFFBF} If I'm anywhere else on the map , I'm either with friends or isolating to focus on stuff !! .⋆❀° }}$![bleh](https://file.garden/axr5KT4dtjBteej2/butterfly38.)
 
@@ -94,10 +94,6 @@
 
   </a>
 
-<p align="center">
-  <a style="text-align: center;"><img src="https://file.garden/axr5KT4dtjBteej2/cat6." width="82%"><img src="https://file.garden/axr5KT4dtjBteej2/cat55." width="5%">
-
-  </a>
   
 
 <p align="center">
