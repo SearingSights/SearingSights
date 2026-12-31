@@ -27,25 +27,22 @@
 
 <div></div>
 
-<div align="center">
-  
+</details>
+ <div align="center">
+<details>
+<summary>  &nbsp;&nbsp; <img src="https://64.media.tumblr.com/c7d6758f94310025ff4c50bca7094082/143f9844278da428-0d/s75x75_c1/cb07e7b6208785505e12b84e253bdf357a0f7dfd.webp" width="20" alt="icon" />&nbsp;&nbsp;    "why do you kin a dog ew" </summary><br>
+${\textsf{\color{#f4bb7b} Okay, here's why I kin Coal ;}}$
+ ${\textsf{\color{#f5bebe} Ever since I was a kid, I did NOT like Christmas at all,}}$
+  ${\textsf{\color{#f5bebe} I could tolerate it,but I just }}$
+  ${\textsf{\color{#f5bebe} found it annoying in general.}}$
+   ${\textsf{\color{#f5bebe} Christmas was the one holiday where I saw my family members overwork }}$
+   ${\textsf{\color{#f5bebe} themselves just for forgetting to buy gifts}}$
+   ${\textsf{\color{#f5bebe} for people, }}$
+   ${\textsf{\color{#f5bebe} Christmas is just an excuse to stress }}$
+    ${\textsf{\color{#f5bebe} people out just to buy gifts that nobody will even open or use in their life. }}$
+   ${\textsf{\color{#f5bebe} Christmas isn't even that exciting anyways lmao.}}$
 
-  ![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)${\textsf{\color{#87712f} Hiya !! I'm Andy , Prezz , or Silver !! ₍ᐢ..ᐢ₎♡ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)
-  
-  ![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)${\textsf{\color{#f6e8c8} I'm almost always at Spawn , Sonic Area , or Marketplace on the Safe Server !! ☕︎ ↟↟ }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)
-
-![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif) ${\textsf{\color{#87712f} Though you can find me near the Bakery on Safe Server 2 !! Or the Homestuck Area at the 18+ Server !! ☕︎ ↟↟ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)
-
-![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)${\textsf{\color{#f6e8c8} If I'm anywhere else on the map , I'm either with friends or isolating to focus on stuff !! ☕︎ ↟↟ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)
-
-![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)${\textsf{\color{#87712f} I check my tab often , but I'm not very aware , please whisper me if you wanna interact !! ☕︎ ↟↟ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)
-
-![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)${\textsf{\color{#f6e8c8} c+h is always good , I dont mind being copied / inspo'd ( as long as you dont impersonate me !! ) ☕︎ ↟↟ }}$![bleh](https://file.garden/axr5KT4dtjBteej2/bro137.webp)
-
-![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif) ${\textsf{\color{#87712f} Lastly , I block freely !! ( especially in large crowds , it's nothing personal I just like empty space ) ☕︎ ↟↟ }}$ ![bleh](https://file.garden/axr5KT4dtjBteej2/bro302.gif)
-
-
-<div></div>
+  <div></div>
 
 
 <p align="center">
